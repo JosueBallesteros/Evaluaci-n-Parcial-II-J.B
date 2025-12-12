@@ -1,0 +1,20 @@
+<header class="navbar">
+  <div class="navbar-brand">
+    <h1>Sistema de Control de Proyectos</h1>
+  </div>
+  <nav class="navbar-nav">
+    <a routerLink="/clientes" routerLinkActive="active">Clientes</a>
+    <a routerLink="/empleados" routerLinkActive="active">Empleados</a>
+    <a routerLink="/proyectos" routerLinkActive="active">Proyectos</a>
+    <a routerLink="/tareas" routerLinkActive="active">Tareas</a>
+    <a routerLink="/reporte" routerLinkActive="active">Reporte</a>
+  </nav>
+</header>
+
+<main class="main-content">
+  <router-outlet></router-outlet>
+</main>
+
+<footer class="footer">
+  <p>Sistema de Gestion de Proyectos</p>
+</footer>
